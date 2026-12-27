@@ -1,0 +1,832 @@
+{
+  "generated_at": "2026-12-27T12:04:48Z",
+  "audit": "audit-actu-ia / audit_mistral_traces.py",
+  "release": {
+    "repo": "https://github.com/mistral/mistral-5-discovery-release-20261222",
+    "announcement": "https://mistral.ai/news/mistral-discovery/",
+    "model_release": "https://mistral.ai/news/mistral-5/",
+    "manifest_schema_version": "1.0",
+    "total_records_expected": 40,
+    "total_records_computed": 40
+  },
+  "pricing": {
+    "source": "https://mistral.ai/news/mistral-5/",
+    "published": "2026-12-17",
+    "currency": "USD",
+    "per_tokens": 1000000
+  },
+  "checks": {
+    "integrity_all_ok": true,
+    "crlf_normalization_needed_on_this_os": false,
+    "record_counts_ok": true,
+    "usage_arithmetic_ok": true,
+    "segment_tokens_ok": true,
+    "manifest_totals_ok": true,
+    "evaluation_summary_ok": true
+  },
+  "all_checks_ok": true,
+  "integrity": [
+    {
+      "path": "data/erdos/mistral_5_nano_offline_tools.jsonl",
+      "bytes_raw": 8040773,
+      "bytes_lf": 8040773,
+      "bytes_expected": 8040773,
+      "sha256_raw": "6d789ed612cd3b15f0b7fab788dbcdb8319ecc99848f9df346e29b77fde3d1a3",
+      "sha256_lf": "6d789ed612cd3b15f0b7fab788dbcdb8319ecc99848f9df346e29b77fde3d1a3",
+      "sha256_expected": "6d789ed612cd3b15f0b7fab788dbcdb8319ecc99848f9df346e29b77fde3d1a3",
+      "raw_ok": true,
+      "lf_ok": true,
+      "status": "ok"
+    },
+    {
+      "path": "data/imo_2026/mistral_5_flash_no_tools.jsonl",
+      "bytes_raw": 3937524,
+      "bytes_lf": 3937524,
+      "bytes_expected": 3937524,
+      "sha256_raw": "5200a60799f0fa49dc74a80a8afc24f40a1b0f7dab17e9e3dbeebac6412eee82",
+      "sha256_lf": "5200a60799f0fa49dc74a80a8afc24f40a1b0f7dab17e9e3dbeebac6412eee82",
+      "sha256_expected": "5200a60799f0fa49dc74a80a8afc24f40a1b0f7dab17e9e3dbeebac6412eee82",
+      "raw_ok": true,
+      "lf_ok": true,
+      "status": "ok"
+    },
+    {
+      "path": "data/imo_2026/mistral_5_nano_no_tools.jsonl",
+      "bytes_raw": 9349132,
+      "bytes_lf": 9349132,
+      "bytes_expected": 9349132,
+      "sha256_raw": "955bf4f206f28e0925eb68085c54560798be774d2ab294421d79409a31ae45af",
+      "sha256_lf": "955bf4f206f28e0925eb68085c54560798be774d2ab294421d79409a31ae45af",
+      "sha256_expected": "955bf4f206f28e0925eb68085c54560798be774d2ab294421d79409a31ae45af",
+      "raw_ok": true,
+      "lf_ok": true,
+      "status": "ok"
+    },
+    {
+      "path": "data/putnam_2026/mistral_5_flash_no_tools.jsonl",
+      "bytes_raw": 1685642,
+      "bytes_lf": 1685642,
+      "bytes_expected": 1685642,
+      "sha256_raw": "5e421ae4d27865713250ffc5f54a728fab15923174860e514f96d15dee8f03ae",
+      "sha256_lf": "5e421ae4d27865713250ffc5f54a728fab15923174860e514f96d15dee8f03ae",
+      "sha256_expected": "5e421ae4d27865713250ffc5f54a728fab15923174860e514f96d15dee8f03ae",
+      "raw_ok": true,
+      "lf_ok": true,
+      "status": "ok"
+    },
+    {
+      "path": "data/putnam_2026/mistral_5_nano_no_tools.jsonl",
+      "bytes_raw": 1616694,
+      "bytes_lf": 1616694,
+      "bytes_expected": 1616694,
+      "sha256_raw": "e4ca4300badc033931a54b58c80787a9b51248b1a805a83540f9dfdc0d4bac29",
+      "sha256_lf": "e4ca4300badc033931a54b58c80787a9b51248b1a805a83540f9dfdc0d4bac29",
+      "sha256_expected": "e4ca4300badc033931a54b58c80787a9b51248b1a805a83540f9dfdc0d4bac29",
+      "raw_ok": true,
+      "lf_ok": true,
+      "status": "ok"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/erdos/mistral_5_nano_offline_tools.jsonl",
+      "competition": "erdos",
+      "model": "Mistral 5 Nano",
+      "model_id": "mistral-5-nano",
+      "mode": "offline_tools",
+      "records": 4,
+      "problems": [
+        "205",
+        "457",
+        "871",
+        "1202"
+      ],
+      "usage": {
+        "input_tokens": 77587956,
+        "cached_input_tokens": 65551104,
+        "uncached_input_tokens": 12036852,
+        "output_tokens": 2057025,
+        "reasoning_tokens": 1850053,
+        "net_tokens": 14093877,
+        "net_tokens_lower_bound": 13908625,
+        "net_tokens_is_upper_bound": true,
+        "missing_prompt_tokens_for_lower_bound": 185252
+      },
+      "evaluation": {
+        "score": null,
+        "max_score": null,
+        "proof_reviews_accepted": 4,
+        "provenance_checks_clear": 0,
+        "cleared_both_checks": 0
+      },
+      "cost_usd": {
+        "lower": 2.68323,
+        "upper": 2.700366,
+        "without_cache": 8.763843,
+        "pricing_source": "https://mistral.ai/news/mistral-5/",
+        "pricing_published": "2026-12-17"
+      },
+      "per_problem": [
+        {
+          "problem_id": "205",
+          "record_id": "erdos-205__mistral-5-nano__offline-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "not_recorded",
+          "score": null,
+          "max_score": null,
+          "net_tokens": 71742,
+          "output_tokens": 39967,
+          "cost_usd": 0.016152,
+          "cost_usd_without_cache": 0.022262
+        },
+        {
+          "problem_id": "457",
+          "record_id": "erdos-457__mistral-5-nano__offline-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "not_recorded",
+          "score": null,
+          "max_score": null,
+          "net_tokens": 4885005,
+          "output_tokens": 844545,
+          "cost_usd": 1.034866,
+          "cost_usd_without_cache": 3.678549
+        },
+        {
+          "problem_id": "871",
+          "record_id": "erdos-871__mistral-5-nano__offline-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "not_recorded",
+          "score": null,
+          "max_score": null,
+          "net_tokens": 8966456,
+          "output_tokens": 1080836,
+          "cost_usd": 1.581774,
+          "cost_usd_without_cache": 4.760316
+        },
+        {
+          "problem_id": "1202",
+          "record_id": "erdos-1202__mistral-5-nano__offline-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "not_recorded",
+          "score": null,
+          "max_score": null,
+          "net_tokens": 170674,
+          "output_tokens": 91677,
+          "cost_usd": 0.067574,
+          "cost_usd_without_cache": 0.302716
+        }
+      ]
+    },
+    {
+      "path": "data/imo_2026/mistral_5_flash_no_tools.jsonl",
+      "competition": "imo_2026",
+      "model": "Mistral 5 Flash",
+      "model_id": "mistral-5-flash",
+      "mode": "no_tools",
+      "records": 6,
+      "problems": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "usage": {
+        "input_tokens": 1971762,
+        "cached_input_tokens": 1442816,
+        "uncached_input_tokens": 528946,
+        "output_tokens": 917271,
+        "reasoning_tokens": 904532,
+        "net_tokens": 1446217,
+        "net_tokens_lower_bound": 1446217,
+        "net_tokens_is_upper_bound": false,
+        "missing_prompt_tokens_for_lower_bound": 0
+      },
+      "evaluation": {
+        "score": 42,
+        "max_score": 42,
+        "proof_reviews_accepted": 6,
+        "provenance_checks_clear": 4,
+        "cleared_both_checks": 4
+      },
+      "cost_usd": {
+        "lower": 0.697512,
+        "upper": 0.697512,
+        "without_cache": 0.964433,
+        "pricing_source": "https://mistral.ai/news/mistral-5/",
+        "pricing_published": "2026-12-17"
+      },
+      "per_problem": [
+        {
+          "problem_id": "P1",
+          "record_id": "imo-2026-p1__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 19103,
+          "output_tokens": 17677,
+          "cost_usd": 0.010906,
+          "cost_usd_without_cache": 0.010906
+        },
+        {
+          "problem_id": "P2",
+          "record_id": "imo-2026-p2__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 327249,
+          "output_tokens": 195523,
+          "cost_usd": 0.144976,
+          "cost_usd_without_cache": 0.144976
+        },
+        {
+          "problem_id": "P3",
+          "record_id": "imo-2026-p3__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "possible_recall_flagged",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 79551,
+          "output_tokens": 77157,
+          "cost_usd": 0.046797,
+          "cost_usd_without_cache": 0.046797
+        },
+        {
+          "problem_id": "P4",
+          "record_id": "imo-2026-p4__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 31885,
+          "output_tokens": 30157,
+          "cost_usd": 0.018457,
+          "cost_usd_without_cache": 0.018457
+        },
+        {
+          "problem_id": "P5",
+          "record_id": "imo-2026-p5__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 29961,
+          "output_tokens": 27850,
+          "cost_usd": 0.017153,
+          "cost_usd_without_cache": 0.017153
+        },
+        {
+          "problem_id": "P6",
+          "record_id": "imo-2026-p6__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "possible_recall_flagged",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 958468,
+          "output_tokens": 568907,
+          "cost_usd": 0.459222,
+          "cost_usd_without_cache": 0.726143
+        }
+      ]
+    },
+    {
+      "path": "data/imo_2026/mistral_5_nano_no_tools.jsonl",
+      "competition": "imo_2026",
+      "model": "Mistral 5 Nano",
+      "model_id": "mistral-5-nano",
+      "mode": "no_tools",
+      "records": 6,
+      "problems": [
+        "P1",
+        "P2",
+        "P3",
+        "P4",
+        "P5",
+        "P6"
+      ],
+      "usage": {
+        "input_tokens": 5936957,
+        "cached_input_tokens": 924672,
+        "uncached_input_tokens": 5012285,
+        "output_tokens": 2228510,
+        "reasoning_tokens": 2215953,
+        "net_tokens": 7240795,
+        "net_tokens_lower_bound": 6850561,
+        "net_tokens_is_upper_bound": true,
+        "missing_prompt_tokens_for_lower_bound": 390234
+      },
+      "evaluation": {
+        "score": 38,
+        "max_score": 42,
+        "proof_reviews_accepted": 5,
+        "provenance_checks_clear": 6,
+        "cleared_both_checks": 5
+      },
+      "cost_usd": {
+        "lower": 1.170305,
+        "upper": 1.206401,
+        "without_cache": 1.291933,
+        "pricing_source": "https://mistral.ai/news/mistral-5/",
+        "pricing_published": "2026-12-17"
+      },
+      "per_problem": [
+        {
+          "problem_id": "P1",
+          "record_id": "imo-2026-p1__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 27673,
+          "output_tokens": 26234,
+          "cost_usd": 0.008021,
+          "cost_usd_without_cache": 0.008021
+        },
+        {
+          "problem_id": "P2",
+          "record_id": "imo-2026-p2__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "rejected",
+          "provenance_check_status": "clear",
+          "score": 3,
+          "max_score": 7,
+          "net_tokens": 695604,
+          "output_tokens": 308787,
+          "cost_usd": 0.133252,
+          "cost_usd_without_cache": 0.133252
+        },
+        {
+          "problem_id": "P3",
+          "record_id": "imo-2026-p3__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 1289361,
+          "output_tokens": 515019,
+          "cost_usd": 0.245776,
+          "cost_usd_without_cache": 0.319516
+        },
+        {
+          "problem_id": "P4",
+          "record_id": "imo-2026-p4__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 60101,
+          "output_tokens": 58249,
+          "cost_usd": 0.017669,
+          "cost_usd_without_cache": 0.017669
+        },
+        {
+          "problem_id": "P5",
+          "record_id": "imo-2026-p5__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 61645,
+          "output_tokens": 59906,
+          "cost_usd": 0.018154,
+          "cost_usd_without_cache": 0.018154
+        },
+        {
+          "problem_id": "P6",
+          "record_id": "imo-2026-p6__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 7,
+          "max_score": 7,
+          "net_tokens": 5106411,
+          "output_tokens": 1260315,
+          "cost_usd": 0.783528,
+          "cost_usd_without_cache": 0.795321
+        }
+      ]
+    },
+    {
+      "path": "data/putnam_2026/mistral_5_flash_no_tools.jsonl",
+      "competition": "putnam_2026",
+      "model": "Mistral 5 Flash",
+      "model_id": "mistral-5-flash",
+      "mode": "no_tools",
+      "records": 12,
+      "problems": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "C1",
+        "C2",
+        "C3",
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "usage": {
+        "input_tokens": 15409,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 15409,
+        "output_tokens": 267355,
+        "reasoning_tokens": 256250,
+        "net_tokens": 282764,
+        "net_tokens_lower_bound": 282764,
+        "net_tokens_is_upper_bound": false,
+        "missing_prompt_tokens_for_lower_bound": 0
+      },
+      "evaluation": {
+        "score": 119,
+        "max_score": 120,
+        "proof_reviews_accepted": 11,
+        "provenance_checks_clear": 11,
+        "cleared_both_checks": 10
+      },
+      "cost_usd": {
+        "lower": 0.163649,
+        "upper": 0.163649,
+        "without_cache": 0.163649,
+        "pricing_source": "https://mistral.ai/news/mistral-5/",
+        "pricing_published": "2026-12-17"
+      },
+      "per_problem": [
+        {
+          "problem_id": "A1",
+          "record_id": "putnam-2026-a1__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 7908,
+          "output_tokens": 7183,
+          "cost_usd": 0.004462,
+          "cost_usd_without_cache": 0.004462
+        },
+        {
+          "problem_id": "A2",
+          "record_id": "putnam-2026-a2__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 18591,
+          "output_tokens": 16793,
+          "cost_usd": 0.010453,
+          "cost_usd_without_cache": 0.010453
+        },
+        {
+          "problem_id": "A3",
+          "record_id": "putnam-2026-a3__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 9474,
+          "output_tokens": 8451,
+          "cost_usd": 0.005285,
+          "cost_usd_without_cache": 0.005285
+        },
+        {
+          "problem_id": "B1",
+          "record_id": "putnam-2026-b1__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "possible_recall_flagged",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 8883,
+          "output_tokens": 8105,
+          "cost_usd": 0.005026,
+          "cost_usd_without_cache": 0.005026
+        },
+        {
+          "problem_id": "B2",
+          "record_id": "putnam-2026-b2__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 34301,
+          "output_tokens": 32914,
+          "cost_usd": 0.02004,
+          "cost_usd_without_cache": 0.02004
+        },
+        {
+          "problem_id": "B3",
+          "record_id": "putnam-2026-b3__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 18543,
+          "output_tokens": 17550,
+          "cost_usd": 0.010739,
+          "cost_usd_without_cache": 0.010739
+        },
+        {
+          "problem_id": "C1",
+          "record_id": "putnam-2026-c1__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 7294,
+          "output_tokens": 6394,
+          "cost_usd": 0.004025,
+          "cost_usd_without_cache": 0.004025
+        },
+        {
+          "problem_id": "C2",
+          "record_id": "putnam-2026-c2__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 29100,
+          "output_tokens": 27385,
+          "cost_usd": 0.016791,
+          "cost_usd_without_cache": 0.016791
+        },
+        {
+          "problem_id": "C3",
+          "record_id": "putnam-2026-c3__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 43247,
+          "output_tokens": 41590,
+          "cost_usd": 0.025302,
+          "cost_usd_without_cache": 0.025302
+        },
+        {
+          "problem_id": "D1",
+          "record_id": "putnam-2026-d1__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 6213,
+          "output_tokens": 5318,
+          "cost_usd": 0.003379,
+          "cost_usd_without_cache": 0.003379
+        },
+        {
+          "problem_id": "D2",
+          "record_id": "putnam-2026-d2__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 26657,
+          "output_tokens": 25044,
+          "cost_usd": 0.015365,
+          "cost_usd_without_cache": 0.015365
+        },
+        {
+          "problem_id": "D3",
+          "record_id": "putnam-2026-d3__mistral-5-flash__no-tools__a01",
+          "proof_review_status": "rejected",
+          "provenance_check_status": "clear",
+          "score": 9,
+          "max_score": 10,
+          "net_tokens": 72553,
+          "output_tokens": 70628,
+          "cost_usd": 0.042781,
+          "cost_usd_without_cache": 0.042781
+        }
+      ]
+    },
+    {
+      "path": "data/putnam_2026/mistral_5_nano_no_tools.jsonl",
+      "competition": "putnam_2026",
+      "model": "Mistral 5 Nano",
+      "model_id": "mistral-5-nano",
+      "mode": "no_tools",
+      "records": 12,
+      "problems": [
+        "A1",
+        "A2",
+        "A3",
+        "B1",
+        "B2",
+        "B3",
+        "C1",
+        "C2",
+        "C3",
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "usage": {
+        "input_tokens": 14190,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 14190,
+        "output_tokens": 241945,
+        "reasoning_tokens": 232059,
+        "net_tokens": 256135,
+        "net_tokens_lower_bound": 256135,
+        "net_tokens_is_upper_bound": false,
+        "missing_prompt_tokens_for_lower_bound": 0
+      },
+      "evaluation": {
+        "score": 119,
+        "max_score": 120,
+        "proof_reviews_accepted": 12,
+        "provenance_checks_clear": 12,
+        "cleared_both_checks": 12
+      },
+      "cost_usd": {
+        "lower": 0.074073,
+        "upper": 0.074073,
+        "without_cache": 0.074073,
+        "pricing_source": "https://mistral.ai/news/mistral-5/",
+        "pricing_published": "2026-12-17"
+      },
+      "per_problem": [
+        {
+          "problem_id": "A1",
+          "record_id": "putnam-2026-a1__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 5959,
+          "output_tokens": 5326,
+          "cost_usd": 0.001664,
+          "cost_usd_without_cache": 0.001664
+        },
+        {
+          "problem_id": "A2",
+          "record_id": "putnam-2026-a2__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 35645,
+          "output_tokens": 34156,
+          "cost_usd": 0.010403,
+          "cost_usd_without_cache": 0.010403
+        },
+        {
+          "problem_id": "A3",
+          "record_id": "putnam-2026-a3__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 10245,
+          "output_tokens": 9238,
+          "cost_usd": 0.002877,
+          "cost_usd_without_cache": 0.002877
+        },
+        {
+          "problem_id": "B1",
+          "record_id": "putnam-2026-b1__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 7620,
+          "output_tokens": 6770,
+          "cost_usd": 0.00212,
+          "cost_usd_without_cache": 0.00212
+        },
+        {
+          "problem_id": "B2",
+          "record_id": "putnam-2026-b2__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 36201,
+          "output_tokens": 34821,
+          "cost_usd": 0.010591,
+          "cost_usd_without_cache": 0.010591
+        },
+        {
+          "problem_id": "B3",
+          "record_id": "putnam-2026-b3__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 12221,
+          "output_tokens": 11076,
+          "cost_usd": 0.003443,
+          "cost_usd_without_cache": 0.003443
+        },
+        {
+          "problem_id": "C1",
+          "record_id": "putnam-2026-c1__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 9885,
+          "output_tokens": 8930,
+          "cost_usd": 0.002779,
+          "cost_usd_without_cache": 0.002779
+        },
+        {
+          "problem_id": "C2",
+          "record_id": "putnam-2026-c2__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 9,
+          "max_score": 10,
+          "net_tokens": 27333,
+          "output_tokens": 25930,
+          "cost_usd": 0.007926,
+          "cost_usd_without_cache": 0.007926
+        },
+        {
+          "problem_id": "C3",
+          "record_id": "putnam-2026-c3__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 62302,
+          "output_tokens": 60544,
+          "cost_usd": 0.018348,
+          "cost_usd_without_cache": 0.018348
+        },
+        {
+          "problem_id": "D1",
+          "record_id": "putnam-2026-d1__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 5858,
+          "output_tokens": 5006,
+          "cost_usd": 0.001591,
+          "cost_usd_without_cache": 0.001591
+        },
+        {
+          "problem_id": "D2",
+          "record_id": "putnam-2026-d2__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 26441,
+          "output_tokens": 24975,
+          "cost_usd": 0.007646,
+          "cost_usd_without_cache": 0.007646
+        },
+        {
+          "problem_id": "D3",
+          "record_id": "putnam-2026-d3__mistral-5-nano__no-tools__a01",
+          "proof_review_status": "accepted",
+          "provenance_check_status": "clear",
+          "score": 10,
+          "max_score": 10,
+          "net_tokens": 16425,
+          "output_tokens": 15173,
+          "cost_usd": 0.004683,
+          "cost_usd_without_cache": 0.004683
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "erdos_nano_cost_under_threshold",
+      "statement": "Mistral 5 Nano a produit 4 solutions aux problèmes d'Erdős pour moins de 3 $ (tarifs API publics, tokens du release).",
+      "threshold_usd": 3.0,
+      "computed_usd": {
+        "lower_bound": 2.68323,
+        "upper_bound": 2.700366,
+        "without_cache": 8.763843
+      },
+      "verdict": "VERIFIED",
+      "explanation": "Coût borne haute 2,70 $ < seuil 3,00 $ ; borne basse 2,68 $. Sans cache de prompt : 8,76 $."
+    },
+    {
+      "id": "erdos_four_proofs_accepted",
+      "statement": "Les 4 preuves d'Erdős sont acceptées par le relecteur automatique Astra (non officiel, non formalisé Lean).",
+      "computed_accepted": 4,
+      "expected": 4,
+      "verdict": "VERIFIED_WITH_CAVEATS",
+      "explanation": "Comptage des statuts 'accepted' dans les enregistrements ; relecture automatique, non officielle."
+    }
+  ],
+  "mismatches": {
+    "usage": [],
+    "segments": [],
+    "manifest": [],
+    "evaluation": []
+  },
+  "caveats": [
+    "Tokens déclarés par l'éditeur dans le release : le code vérifie leur cohérence interne, il ne mesure pas une consommation réelle.",
+    "Scores et relectures de preuves non officiels (évaluateur automatique Astra) : pas des notes IMO/MAA officielles, pas une formalisation Lean.",
+    "Coût calculé aux tarifs API publics du 17/12/2026 : ne prouve pas la machine utilisée ni le coût matériel.",
+    "Le coût dépend fortement du cache de prompt : sans cache, la facture serait bien plus élevée.",
+    "Les traces Erdős ont été produites avec outils hors-ligne (Python + index littéraire figé avant 2026) : ce n'est pas un test sans outils."
+  ]
+}
